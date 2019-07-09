@@ -1,6 +1,6 @@
-Welcome to the docker study wiki!
+# Welcome to the docker study wiki!
 
-* 스터디명 : 고래밥(goraebab)
+* 스터디명 : 고래밥(goraebab) 
 * 인원 : 13명
 * 도서 : 선정중
 * 기간 : 2019.07 ~ 2019.08
