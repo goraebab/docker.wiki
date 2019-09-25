@@ -10,8 +10,10 @@
 2. docker cp [host 파일경로] [container name]:[container 내부 경로] 사용하여 plugin 폴더에 파일 copy
 3. restart
 
-## Jenkins에서 프로젝트 소스를 받아와야 하는 부분이 있어서, 임시로 자바프로젝트 생성
-1. https://github.com/goraebab/test_project
+## 자바프로젝트 생성
+1. Jenkins에서 프로젝트 소스를 받아와야 하는 부분이 있는데, 다른 그룹에서 할때까지 기다릴 수 없어서 임시로 프로젝트 생성
+2. https://github.com/goraebab/test_project
+
 
 
 
