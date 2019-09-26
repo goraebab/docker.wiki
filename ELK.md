@@ -6,8 +6,7 @@
 ## ELK 설치 실습  
 * git 클론  
   - git clone https://github.com/deviantony/docker-elk.git  
-* 설치 파일 하위 경로  
-  
+
 * docker 컴포즈 실행  
   - docker-compose up -d  
 
