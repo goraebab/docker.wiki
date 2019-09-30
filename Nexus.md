@@ -4,7 +4,7 @@
 > sonatype/nexus3
 	 
 
-### ** Nexus 컨테이너 실행**
+### **Nexus 컨테이너 실행**
 
 *포트 설정*
 
@@ -33,9 +33,9 @@ docker run -d -p 8081:8081 -p 8082:8082 --name nexus -v /home/nexus-data:/nexus-
 
 ![nexus_1](https://studystorage11.s3.ap-northeast-2.amazonaws.com/docker/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA+2019-09-29+%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE+3.58.56.png)
 
-Name : docker-registry
-HTTP : 8082
-Enable Docker V1 API :  체크해야만 HTTP 통신이가능 v2는 https만 가능하기 때문에 v1을 사용
+Name : docker-registry  
+HTTP : 8082  
+Enable Docker V1 API :  체크해야만 HTTP 통신이가능 v2는 https만 가능하기 때문에 v1을 사용  
 
 ### **Docker 설정 변경**
 구축된 Nexus 저장소를 이용할 수 있도록 insecure-registry 옵션을 부여 해야함
