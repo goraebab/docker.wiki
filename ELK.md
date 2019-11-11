@@ -9,8 +9,10 @@
  git clone https://github.com/deviantony/docker-elk.git  
 ```
 
-# docker 이미지 생성 (공식홈에 있는 image를 pull 받아 내가 설정한 config 들로 다시 build를 진행해 image를 생성)
+## docker 이미지 생성 
 * docker build 
+  - 공식홈에 있는 image를 pull 받아 내가 설정한 config 들로 다시 build를 진행해 image를 생성
+
 ```
 docker-compose build
 ```
@@ -21,7 +23,7 @@ docker-compose up -d
 ```
 
 * 실행중 xpack 관련오류 발생시 아래와 같이 elasticsearch.yml 설정에 xpack 관련설정 false로 해결  
-  xpack : 클러스터를 보호하기위해 사용. 설정을 false 시 자격 증명을 사용하지 않음
+  - xpack : 클러스터를 보호하기위해 사용. 설정을 false 시 자격 증명을 사용하지 않음
 
 ```
 xpack.security.enabled: false  
